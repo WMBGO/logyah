@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b1119">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="LogYah helps mobile QA teams find, collect and package iOS and Android logs. Save phone profiles, filter files and share one ZIP.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%20role%3D%22img%22%20aria-labelledby%3D%22title%20desc%22%3E%0A%20%20%3Ctitle%20id%3D%22title%22%3ELogYah%20log%20bundle%3C%2Ftitle%3E%0A%20%20%3Cdesc%20id%3D%22desc%22%3EA%20mint%20log%20sheet%20with%20two%20navy%20log%20strokes%2C%20a%20lavender%20rear%20sheet%2C%20and%20three%20zipper%20teeth%20with%20a%20gold%20pull.%3C%2Fdesc%3E%0A%20%20%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2228%22%20fill%3D%22%230b1722%22%2F%3E%0A%20%20%3Crect%20x%3D%2242%22%20y%3D%2222%22%20width%3D%2264%22%20height%3D%2272%22%20rx%3D%2213%22%20fill%3D%22%23b9acec%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M22%2054%20Q22%2036%2040%2036%20L78%2036%20Q92%2036%2092%2050%20L92%2081%20L68%20108%20L40%20108%20Q22%20108%2022%2090%20Z%22%20fill%3D%22%2379dfd3%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M68%2096%20Q68%2091%2073%2091%20L83%2091%20L68%20108%20Z%22%20fill%3D%22%233eafa5%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M35%2057%20L62%2057%20M35%2073%20L62%2073%22%20fill%3D%22none%22%20stroke%3D%22%230b202b%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M88%2036%20L88%2082%22%20fill%3D%22none%22%20stroke%3D%22%230b202b%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M88%2036%20L88%2082%22%20fill%3D%22none%22%20stroke%3D%22%2379dfd3%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%20%3Crect%20x%3D%2282%22%20y%3D%2243%22%20width%3D%2212%22%20height%3D%229%22%20rx%3D%223%22%20fill%3D%22%2379dfd3%22%20stroke%3D%22%230b202b%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%3Crect%20x%3D%2282%22%20y%3D%2257%22%20width%3D%2212%22%20height%3D%229%22%20rx%3D%223%22%20fill%3D%22%2379dfd3%22%20stroke%3D%22%230b202b%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%3Crect%20x%3D%2282%22%20y%3D%2271%22%20width%3D%2212%22%20height%3D%229%22%20rx%3D%223%22%20fill%3D%22%2379dfd3%22%20stroke%3D%22%230b202b%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M88%2082%20Q95%2082%2096.5%2088.5%20L100.5%20101.5%20Q103%20111%2093%20111%20L83%20111%20Q73%20111%2075.5%20101.5%20L79.5%2088.5%20Q81%2082%2088%2082%20Z%22%20fill%3D%22%230b202b%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M88%2085%20Q92.5%2085%2093.5%2089.5%20L97.5%20102%20Q99%20108%2093%20108%20L83%20108%20Q77%20108%2078.5%20102%20L82.5%2089.5%20Q83.5%2085%2088%2085%20Z%22%20fill%3D%22%23f6c96c%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M86.5%2097%20L89.5%2097%20Q91%2097%2091.5%2098.5%20L92%20102%20L84%20102%20L84.5%2098.5%20Q85%2097%2086.5%2097%20Z%22%20fill%3D%22%230b202b%22%2F%3E%0A%3C%2Fsvg%3E">
+  <title>LogYah — Phone logs. Packed and ready.</title>
+  <style>
+    :root{--bg:#0b1119;--surface:#111c27;--raised:#172430;--border:#263642;--text:#ecf3f6;--muted:#a1b1bf;--mint:#79dfd3;--mint-dark:#143a36;--lavender:#b9acec;--gold:#f6c96c;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:32px}
+    body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}button{font:inherit}svg{display:block;flex-shrink:0}button,a{-webkit-tap-highlight-color:transparent}
+    a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--mint);outline-offset:5px}
+    ::selection{background:var(--mint);color:var(--bg)}[hidden]{display:none!important}
+    .wrap{width:min(1200px,calc(100% - 96px));margin-inline:auto}.muted{color:var(--muted)}.mint{color:var(--mint)}
+    .icon{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+    .defs{position:absolute;width:0;height:0;overflow:hidden}.skip{position:absolute;left:20px;top:-80px;background:var(--mint);color:var(--bg);padding:12px 20px;z-index:20;border-radius:8px}.skip:focus{top:12px}
+    .brand{display:inline-flex;align-items:center;gap:10px;font-weight:680;font-size:25px;letter-spacing:-1.1px;line-height:1}.brand-mark{width:43px;height:43px}
+    .brand-name span{color:var(--mint)}.site-header{height:104px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .nav{display:flex;align-items:center;gap:32px;font-size:13px;font-weight:520}.nav>a{color:var(--muted);transition:color .18s}.nav>a:hover{color:var(--text)}
+    .nav .nav-download{color:var(--text);border:1px solid var(--border);border-radius:7px;padding:9px 16px;display:flex;align-items:center;gap:10px}.nav-download .icon{width:15px;height:15px}
+    .hero{padding:76px 0 100px;display:grid;grid-template-columns:1fr 1.18fr;gap:52px;align-items:center;position:relative}
+    .eyebrow{display:flex;align-items:center;gap:11px;font:11px/1.5 var(--mono);font-weight:500;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted)}.eyebrow::before{content:"";width:19px;height:2px;background:var(--mint)}
+    h1{font-size:clamp(47px,4.55vw,66px);font-weight:620;letter-spacing:-3.4px;line-height:1.075;margin:25px 0 25px}h1 span{display:block;color:var(--mint)}
+    .hero-copy>p{color:var(--muted);font-size:17px;max-width:390px;line-height:1.8;margin:0 0 30px}.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:22px}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:13px 20px;border:1px solid transparent;border-radius:7px;font-size:13px;font-weight:650;min-height:49px;transition:background .18s,transform .18s}
+    .button-primary{background:var(--mint);color:#0b2927}.button-primary:hover{background:#a0eee4;transform:translateY(-2px)}.button .icon{width:17px;height:17px}.text-link{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--text)}.text-link:hover{color:var(--mint)}.text-link .icon{width:17px;height:17px}
+    .hero-platforms{display:flex;gap:18px;margin-top:29px;font:10px/1.6 var(--mono);color:var(--muted);letter-spacing:.1px}.hero-platforms span{display:flex;align-items:center;gap:6px}.hero-platforms .icon{width:12px;height:12px;color:var(--mint)}
+    .preview{margin:0;min-width:0;position:relative;padding-bottom:0}.preview::before{content:"";position:absolute;width:min(340px,75%);height:340px;left:25%;top:-60px;z-index:-1;background:radial-gradient(circle,#79dfd30e,transparent 70%)}
+    .app-window{background:#0e1721;border:1px solid #344651;border-radius:12px;box-shadow:0 34px 85px #0005;overflow:hidden;transform:perspective(1400px) rotateY(-4deg) rotateX(2deg)}
+    .window-bar{height:42px;display:flex;align-items:center;gap:6px;padding:0 14px;border-bottom:1px solid var(--border);background:#15212c;color:var(--muted);font:10px var(--mono)}.window-bar>i{height:6px;width:6px;border-radius:50%;background:#576674}.window-bar>i:first-child{background:#f69c92}.window-bar>i:nth-child(2){background:var(--gold)}.window-bar>i:nth-child(3){background:var(--mint)}.window-bar>span{margin-left:auto;margin-right:auto;transform:translateX(-12px);font:11px var(--sans)}
+    .preview-body{display:grid;grid-template-columns:146px minmax(0,1fr);min-height:330px}.preview-sidebar{padding:22px 11px;background:#101a24;border-right:1px solid var(--border)}
+    .preview-brand{font-size:14px;font-weight:680;letter-spacing:-.5px;margin:0 8px 29px}.preview-brand span{color:var(--mint)}.preview-label{font:8px var(--mono);color:#a2b1c0;letter-spacing:1.2px;margin:0 7px 12px;text-transform:uppercase}
+    .preview-profile{margin-bottom:7px;padding:10px 8px;border:1px solid var(--border);border-radius:6px;color:#bfccd5;font-size:9px;line-height:1.7}.preview-profile strong{font-size:9px;color:var(--text);font-weight:550;display:block;white-space:nowrap}.preview-profile span{color:#a2b1c0;font-size:8px}.preview-profile.active{background:#13332f;border-color:#3a6a62}.preview-profile.active strong{color:var(--mint)}
+    .preview-main{padding:23px 21px 24px;min-width:0}.preview-heading{display:flex;align-items:center;justify-content:space-between;font-size:17px;font-weight:560;letter-spacing:-.5px;margin-bottom:3px}.preview-heading svg{width:14px;height:14px;color:var(--muted)}.preview-context{font-size:9px;color:var(--muted);margin-bottom:20px}.connection{font:8px var(--mono);display:flex;gap:7px;align-items:center;color:var(--mint);border:1px solid #2b4646;border-radius:5px;padding:9px;background:#112a29;margin-bottom:16px}.connection i{width:4px;height:4px;border-radius:50%;background:var(--mint)}
+    .preview-section-heading{display:flex;justify-content:space-between;color:#bac8d2;font-size:9px;margin-bottom:8px}.preview-section-heading>span{font:8px var(--mono);color:var(--muted)}
+    .log-line{display:flex;align-items:center;gap:8px;font-size:9px;color:#cdd8df;padding:10px 0;border-bottom:1px solid #24323c}.tick{width:11px;height:11px;display:grid;place-items:center;border:1px solid var(--mint);border-radius:3px;background:var(--mint);color:#0b2927;font-size:8px;line-height:1}.log-line em{font:8px var(--mono);color:var(--muted);margin-left:auto}
+    .preview-collect{margin-top:17px;display:flex;justify-content:space-between;align-items:center;gap:8px}.preview-collect>span{font:8px var(--mono);color:var(--muted)}.preview-collect>b{background:var(--mint);color:#0b2927;border-radius:4px;font-size:9px;font-weight:650;padding:7px 12px}
+    .zip-receipt{position:absolute;right:-16px;bottom:36px;display:flex;align-items:center;gap:12px;border:1px solid #44615b;background:#172a2a;box-shadow:0 12px 25px #0004;border-radius:9px;padding:13px 20px 13px 14px;font-size:11px;line-height:1.6}.receipt-icon{background:#294842;color:var(--mint);padding:10px;border-radius:7px}.receipt-icon svg{width:19px;height:19px}.zip-receipt strong{font-size:12px;font-weight:550}.zip-receipt span{display:block;color:#abc6c0;font:9px/1.8 var(--mono)}
+    figcaption{color:var(--muted);font:9px/1.7 var(--mono);margin-top:70px;text-align:center;letter-spacing:.2px}
+    .support-strip{display:flex;justify-content:space-between;align-items:center;gap:32px;padding:28px 0;border-block:1px solid var(--border)}.support-strip>span{color:var(--muted);font-size:12px;max-width:190px;line-height:1.65}.support-items{display:flex;align-items:center;justify-content:space-between;gap:36px;flex:1;max-width:720px}.support-item{display:flex;gap:10px;align-items:center;font-size:13px;font-weight:550;white-space:nowrap}.support-item svg{color:var(--muted);width:19px;height:19px}
+    .section{padding:100px 0}.section-heading{max-width:590px}.section-heading h2,h2.section-title{font-weight:560;font-size:clamp(30px,3.1vw,42px);line-height:1.2;letter-spacing:-1.6px;margin:16px 0}.section-heading>p{color:var(--muted);font-size:15px;max-width:505px;line-height:1.85;margin:0}
+    .features{display:grid;grid-template-columns:1fr 1.05fr;gap:96px}.feature-list{padding-top:2px}.feature{display:grid;grid-template-columns:26px 1fr;gap:19px;padding:25px 0;border-bottom:1px solid var(--border)}.feature:first-child{padding-top:0}.feature:last-child{border-bottom:0;padding-bottom:0}.feature>svg{color:var(--mint);margin-top:3px}.feature h3{font-size:16px;font-weight:550;letter-spacing:-.3px;margin:0 0 7px}.feature p{font-size:13px;line-height:1.85;color:var(--muted);margin:0}
+    .xlog-sample{margin-top:35px;display:flex;align-items:center;gap:13px;flex-wrap:wrap;font:11px var(--mono);color:var(--muted)}.xlog-sample code{padding:9px 12px;border:1px solid var(--border);border-radius:5px;background:#101c25;color:#c0d0d9;font:inherit}.xlog-sample code:last-child{color:var(--mint);border-color:#31524d}.xlog-sample svg{width:17px;height:17px;color:var(--mint)}
+    .workflow-section{padding-block:72px;background:#101a23;border-block:1px solid var(--border)}.workflow-heading{display:flex;justify-content:space-between;align-items:end;gap:40px}.workflow-heading p{color:var(--muted);font-size:13px;max-width:265px;line-height:1.85;margin-bottom:19px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:42px;margin-top:49px;list-style:none;padding:0}.step-number{display:block;font:11px var(--mono);color:var(--mint);margin-bottom:20px;padding-top:17px;border-top:1px solid #38504f}.step h3{font-size:18px;font-weight:550;letter-spacing:-.4px;margin:0 0 10px}.step p{font-size:13px;color:var(--muted);line-height:1.85;margin:0;max-width:310px}
+    .getting-started{display:grid;grid-template-columns:1fr 1.1fr;gap:85px;align-items:start}.setup{border:1px solid var(--border);border-radius:10px;overflow:hidden;background:#101a23}.setup-tabs{display:flex;border-bottom:1px solid var(--border);padding:8px;gap:5px}.setup-tab{flex:1;padding:11px 5px;background:transparent;color:var(--muted);border:1px solid transparent;border-radius:5px;font-size:12px;cursor:pointer;white-space:nowrap}.setup-tab:hover{color:var(--text)}.setup-tab[aria-selected=true]{background:#193631;color:var(--mint);border-color:#31554e}.setup-panel{padding:25px 28px 28px;min-height:251px}.setup-panel h3{font-size:15px;font-weight:550;margin:0 0 17px;letter-spacing:-.2px}.setup-panel ol{padding-left:18px;margin:0;color:var(--muted);font-size:13px;line-height:1.85}.setup-panel li{padding-left:5px;margin-block:9px}.setup-panel strong{font-weight:550;color:var(--text)}.setup-note{font-size:11px;color:var(--muted);line-height:1.85;margin:18px 0 0;border-top:1px solid var(--border);padding-top:14px}.setup-note a{color:var(--mint);text-decoration:underline;text-underline-offset:3px}.setup-panel:focus-visible{outline:2px solid var(--mint);outline-offset:-4px}
+    .downloads-section{background:#132521;border:1px solid #304b42;border-radius:13px;padding:48px 52px;position:relative;overflow:hidden}.download-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:30px}.download-heading h2{font-size:35px;line-height:1.25;font-weight:560;letter-spacing:-1.4px;margin:12px 0}.download-heading p{font-size:13px;color:#adc4ba;margin:0;max-width:470px;line-height:1.85}.team-label{display:inline-flex;align-items:center;gap:7px;color:#c3d7cf;border:1px solid #3e5c50;white-space:nowrap;padding:7px 10px;border-radius:5px;font:10px var(--mono)}.team-label svg{width:13px;height:13px}.download-cards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}.download-card{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#0f1e1b;border:1px solid #354f44;padding:23px;border-radius:8px}.download-platform{display:flex;gap:15px;align-items:center}.download-platform>.icon{width:25px;height:25px;color:var(--text)}.download-platform h3{font-size:15px;line-height:1.5;margin:0;font-weight:550}.download-platform p{font-size:11px;color:#a8c0b4;margin:2px 0 0}.download-button{border:1px solid #405c50;border-radius:5px;padding:9px 12px;color:#b3cbbc;background:#20382c;font-size:10px;font-weight:550;white-space:nowrap;cursor:default;display:inline-flex;align-items:center;justify-content:center;min-height:38px}.download-button.ready{background:var(--mint);color:#0b2927;cursor:pointer}.download-button.ready:hover{background:#a0eee4}.download-note{font-size:11px;color:#adc4ba;margin:21px 0 0;display:flex;gap:9px;align-items:flex-start}.download-note svg{width:15px;height:15px;margin-top:1px}
+    .faq-section{display:grid;grid-template-columns:.75fr 1.25fr;gap:100px}.faqs{border-top:1px solid var(--border)}details{border-bottom:1px solid var(--border)}summary{display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:14px;font-weight:500;cursor:pointer;list-style:none;padding:22px 0}summary::-webkit-details-marker{display:none}summary::after{content:"+";font:20px/1 var(--sans);color:var(--mint)}details[open] summary::after{content:"−"}details p{font-size:13px;color:var(--muted);line-height:1.9;max-width:580px;margin:0 30px 23px 0}
+    .site-footer{display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:1px solid var(--border);padding:29px 0 35px}.footer-brand{font-size:19px;gap:8px}.footer-brand .brand-mark{width:31px;height:31px}.site-footer p{font-size:11px;color:var(--muted);margin:0}.site-footer>a:last-child{display:flex;gap:8px;align-items:center;font-size:11px;color:var(--muted)}.site-footer>a:last-child .icon{width:15px;height:15px}
+    @media(min-width:1500px){.hero{gap:75px}}
+    @media(max-width:1100px){.wrap{width:calc(100% - 64px)}.hero{gap:35px;padding:58px 0 75px;grid-template-columns:.95fr 1.1fr}h1{font-size:53px;letter-spacing:-2.8px}.hero-copy>p{font-size:15px}.preview-body{grid-template-columns:117px minmax(0,1fr)}.preview-main{padding:20px 15px}.preview-sidebar{padding-inline:8px}.preview-profile{padding-inline:6px}.hero-platforms{gap:13px}.zip-receipt{right:-8px;padding:11px}.features,.getting-started{gap:55px}.support-items{gap:20px}.downloads-section{padding:38px}.download-card{padding:19px;gap:12px}.download-platform{gap:10px}.faq-section{gap:65px}}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:49px;max-width:650px;margin:auto;padding-top:46px}.hero-copy{max-width:570px}h1{font-size:64px}.hero-copy>p{max-width:445px;font-size:16px}.preview{margin-inline:8px}.preview-body{grid-template-columns:160px minmax(0,1fr)}.preview-main{padding:24px}.preview-profile{font-size:10px;padding:12px}.preview-profile strong{font-size:10px}.preview-profile span{font-size:9px}.preview-label{font-size:9px}.preview-collect>b{font-size:10px}.zip-receipt{right:-13px;bottom:44px;padding:13px 20px}.support-strip{align-items:flex-start}.support-items{display:grid;grid-template-columns:1fr 1fr;gap:16px 25px}.support-strip>span{max-width:150px}.features,.getting-started{grid-template-columns:1fr;gap:38px}.section{padding-block:72px}.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:25px}.feature{padding:0;border:0;gap:13px}.feature:last-child{grid-column:1/-1;border-top:1px solid var(--border);padding-top:24px}.workflow-heading p{max-width:235px}.steps{gap:26px}.download-cards{grid-template-columns:1fr}.download-heading h2{font-size:32px}.faq-section{grid-template-columns:1fr;gap:30px}.site-footer p{max-width:190px}.nav{gap:24px}.getting-started .section-heading>p{max-width:550px}.setup-panel{min-height:0}}
+    @media(max-width:560px){.wrap{width:calc(100% - 40px)}.site-header{height:86px;gap:15px}.brand{font-size:24px}.brand-mark{width:38px;height:38px}.nav{gap:0}.nav>.nav-secondary{display:none}.nav .nav-download{padding:8px 12px;font-size:11px}.hero{padding-top:40px;gap:42px;padding-bottom:48px}h1{font-size:clamp(43px,10.7vw,60px);letter-spacing:-2.6px;margin-block:23px}.hero-copy>p{font-size:15px;max-width:350px}.hero-actions{gap:20px}.button{padding:12px 17px}.hero-platforms{gap:16px;flex-wrap:wrap;font-size:9px}.preview{margin-inline:0}.app-window{transform:none;border-radius:9px}.window-bar{height:32px;font-size:8px}.window-bar>span{font-size:9px}.preview-body{grid-template-columns:109px minmax(0,1fr);min-height:290px}.preview-sidebar{padding:19px 7px}.preview-main{padding:19px 13px}.preview-brand{font-size:12px;margin-bottom:22px}.preview-label{font-size:7px;letter-spacing:.6px;margin-inline:4px}.preview-profile{padding:9px 6px}.preview-profile strong{font-size:8px}.preview-profile span{font-size:7px}.preview-heading{font-size:15px}.preview-context{font-size:8px;margin-bottom:15px}.connection{font-size:7px;padding:8px 6px;gap:5px}.preview-section-heading{font-size:8px}.preview-section-heading>span{font-size:7px}.log-line{font-size:8px;padding:9px 0;gap:6px}.log-line em{font-size:7px}.preview-collect>span{font-size:7px}.preview-collect>b{font-size:8px;padding:7px 9px}.zip-receipt{bottom:28px;right:9px;gap:9px;padding:10px 13px;border-radius:7px}.zip-receipt strong{font-size:10px}.zip-receipt span{font-size:8px}.receipt-icon{padding:7px}.receipt-icon svg{width:17px;height:17px}.preview{padding-bottom:48px}figcaption{position:relative;top:35px;font-size:8px;margin-top:12px}.support-strip{padding-block:24px;display:block}.support-strip>span{display:block;max-width:none;margin-bottom:20px;font-size:11px}.support-items{gap:17px}.support-item{font-size:12px;gap:8px}.support-item svg{width:17px;height:17px}.section{padding-block:56px}.section-heading h2,h2.section-title{font-size:32px;letter-spacing:-1.15px}.section-heading>p{font-size:14px}.feature-list{display:block}.feature{padding:22px 0;border-bottom:1px solid var(--border);gap:18px}.feature:last-child{border:0;padding-top:22px}.feature p{font-size:13px}.xlog-sample{gap:9px;font-size:10px;margin-top:25px}.xlog-sample code{padding:9px}.workflow-section{padding-block:52px}.workflow-heading{display:block}.workflow-heading p{max-width:300px;margin:16px 0 0}.steps{grid-template-columns:1fr;gap:27px;margin-top:30px;margin-bottom:0}.step{display:grid;grid-template-columns:28px 1fr;gap:0 19px}.step-number{grid-row:1/3;border:0;padding-top:5px;margin:0}.step h3{font-size:17px;margin-bottom:6px}.step p{max-width:none}.getting-started{gap:29px}.setup-tabs{gap:2px;padding:6px}.setup-tab{font-size:11px;padding-block:11px}.setup-panel{padding:21px}.setup-panel li{margin-block:11px}.downloads-section{padding:28px 22px;border-radius:9px}.download-heading{display:block}.download-heading h2{font-size:29px;letter-spacing:-1px;max-width:250px}.team-label{margin-top:20px}.download-cards{margin-top:25px;gap:12px}.download-card{padding:18px 14px}.download-platform{gap:12px}.download-platform>.icon{width:21px;height:21px}.download-platform h3{font-size:14px}.download-platform p{font-size:10px}.download-button{padding:8px 10px;font-size:9px}.download-note{font-size:10px;margin-top:18px}.faq-section{gap:23px}summary{font-size:13px;padding-block:21px}.site-footer{flex-wrap:wrap;gap:20px;padding-top:24px}.footer-brand{font-size:19px}.site-footer p{order:3;max-width:none;width:100%;font-size:10px}.site-footer>a:last-child{margin-left:auto}.footer-brand .brand-mark{width:30px;height:30px}}
+    @media(max-width:380px){.download-card{align-items:flex-start;flex-direction:column;gap:15px}.download-button{width:100%;font-size:11px}.download-platform{gap:13px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <!-- The existing LogYah mark, shared with the desktop app. -->
+      <symbol id="logo" viewBox="0 0 128 128">
+        <rect x="4" y="4" width="120" height="120" rx="28" fill="#0b1722"/><rect x="42" y="22" width="64" height="72" rx="13" fill="#b9acec"/>
+        <path d="M22 54 Q22 36 40 36 L78 36 Q92 36 92 50 L92 81 L68 108 L40 108 Q22 108 22 90 Z" fill="#79dfd3"/><path d="M68 96 Q68 91 73 91 L83 91 L68 108 Z" fill="#3eafa5"/>
+        <path d="M35 57 L62 57 M35 73 L62 73" fill="none" stroke="#0b202b" stroke-width="7" stroke-linecap="round"/><path d="M88 36 L88 82" fill="none" stroke="#0b202b" stroke-width="10" stroke-linecap="round"/><path d="M88 36 L88 82" fill="none" stroke="#79dfd3" stroke-width="4" stroke-linecap="round"/>
+        <rect x="82" y="43" width="12" height="9" rx="3" fill="#79dfd3" stroke="#0b202b" stroke-width="3"/><rect x="82" y="57" width="12" height="9" rx="3" fill="#79dfd3" stroke="#0b202b" stroke-width="3"/><rect x="82" y="71" width="12" height="9" rx="3" fill="#79dfd3" stroke="#0b202b" stroke-width="3"/>
+        <path d="M88 82 Q95 82 96.5 88.5 L100.5 101.5 Q103 111 93 111 L83 111 Q73 111 75.5 101.5 L79.5 88.5 Q81 82 88 82 Z" fill="#0b202b"/><path d="M88 85 Q92.5 85 93.5 89.5 L97.5 102 Q99 108 93 108 L83 108 Q77 108 78.5 102 L82.5 89.5 Q83.5 85 88 85 Z" fill="#f6c96c"/><path d="M86.5 97 L89.5 97 Q91 97 91.5 98.5 L92 102 L84 102 L84.5 98.5 Q85 97 86.5 97 Z" fill="#0b202b"/>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></symbol>
+      <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+      <symbol id="phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4m-3 14h2"/></symbol>
+      <symbol id="folder" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h5l3 4h6a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></symbol>
+      <symbol id="filter" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="#0b1119"/><circle cx="16" cy="12" r="2" fill="#0b1119"/><circle cx="10" cy="18" r="2" fill="#0b1119"/></symbol>
+      <symbol id="file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Zm0 0v6h6M8 13h8m-8 4h6"/></symbol>
+      <symbol id="zip" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Zm0 0v6h6M10 2v2m-2 0v2m2 0v2m-2 0v2m2 0v2m-2 3h3v4H8Z"/></symbol>
+      <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+      <symbol id="monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></symbol>
+      <symbol id="windows" viewBox="0 0 24 24"><path d="m3 5 8-1v8H3Zm10-1 8-1v9h-8ZM3 14h8v7l-8-1Zm10 0h8v9l-8-1Z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="apple" viewBox="0 0 24 24"><path d="M15.2 5.2c.9-1 1.4-2.2 1.3-3.4-1.3.1-2.6.8-3.4 1.7-.7.8-1.3 2-1.1 3.2 1.3.1 2.4-.6 3.2-1.5ZM19.3 12.5c0-2 1.6-3 1.7-3.1-.9-1.4-2.4-1.5-2.9-1.6-1.3-.2-2.5.8-3.2.8s-1.7-.8-2.8-.8c-1.5 0-2.8.9-3.5 2.1-1.5 2.6-.4 6.4 1.1 8.5.7 1.1 1.6 2.2 2.8 2.2 1.1 0 1.5-.7 2.9-.7s1.8.7 2.9.7c1.2 0 2-1.1 2.7-2.1.9-1.2 1.2-2.4 1.2-2.5-.1 0-2.9-1.1-2.9-3.5Z" transform="translate(-2)" fill="currentColor" stroke="none"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header wrap">
+    <a href="#top" class="brand" aria-label="LogYah home"><svg class="brand-mark" aria-hidden="true"><use href="#logo"/></svg><span class="brand-name">Log<span>Yah</span></span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav-secondary" href="#features">Features</a><a class="nav-secondary" href="#workflow">How it works</a><a class="nav-secondary" href="#faq">FAQ</a>
+      <a class="nav-download" href="#download">Get LogYah<svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow">A little less QA busywork</div>
+        <h1 id="hero-title">Phone logs.<span>Packed and ready.</span></h1>
+        <p>Find the right mobile logs without hunting through folders. Choose your app, collect what you need, and share one tidy ZIP.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#download">Get LogYah<svg class="icon" aria-hidden="true"><use href="#down"/></svg></a><a class="text-link" href="#workflow">See how it works<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+        <div class="hero-platforms"><span><svg class="icon" aria-hidden="true"><use href="#check"/></svg>iOS + Android logs</span><span><svg class="icon" aria-hidden="true"><use href="#check"/></svg>Windows + macOS app</span></div>
+      </div>
+      <figure class="preview" aria-label="Illustrative LogYah workspace with saved phone profiles, selected log types, and a ZIP export">
+        <div class="app-window" aria-hidden="true">
+          <div class="window-bar"><i></i><i></i><i></i><span>LogYah · Log workspace</span></div>
+          <div class="preview-body">
+            <div class="preview-sidebar"><div class="preview-brand">Log<span>Yah</span></div><div class="preview-label">Phone profiles</div><div class="preview-profile"><strong>BIGO LIVE · iOS</strong><span>Test iPhone</span></div><div class="preview-profile active"><strong>IMO · Android</strong><span>Test Android</span></div></div>
+            <div class="preview-main"><div class="preview-heading">Collect logs<svg class="icon"><use href="#folder"/></svg></div><div class="preview-context">IMO · Android</div><div class="connection"><i></i>Android connected via USB</div><div class="preview-section-heading">Choose log types<span>Today</span></div><div class="log-line"><span class="tick">✓</span>Client xlog<em>4 files</em></div><div class="log-line"><span class="tick">✓</span>Video SDK<em>2 files</em></div><div class="log-line"><span class="tick">✓</span>Audio SDK<em>2 files</em></div><div class="preview-collect"><span>8 matched files</span><b>Collect logs ↗</b></div></div>
+          </div>
+        </div>
+        <div class="zip-receipt" aria-hidden="true"><div class="receipt-icon"><svg class="icon"><use href="#zip"/></svg></div><div><strong>Ready for your developer.</strong><span>Selected logs → one ZIP</span></div></div>
+        <figcaption>Illustrative workspace · sample profiles and files</figcaption>
+      </figure>
+    </section>
+
+    <div class="support-strip wrap" aria-label="At a glance"><span>One familiar workspace.<br>Across your testing devices.</span><div class="support-items"><div class="support-item"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>iOS &amp; Android</div><div class="support-item"><svg class="icon" aria-hidden="true"><use href="#monitor"/></svg>Mac &amp; Windows</div><div class="support-item"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Local xlog decoding</div><div class="support-item"><svg class="icon" aria-hidden="true"><use href="#zip"/></svg>ZIP export</div></div></div>
+
+    <section id="features" class="features section wrap" aria-labelledby="features-title">
+      <div class="section-heading"><div class="eyebrow">Less back-and-forth</div><h2 id="features-title">Keep your focus<br>on the issue.</h2><p>“Which folder?” “Which file?” “Can you zip it?” Save the setup once, then spend more time testing and less time collecting evidence.</p><div class="xlog-sample" aria-label="An original xlog is kept, with a readable log copy added"><code>client.xlog</code><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg><code>client.xlog.log</code></div></div>
+      <div class="feature-list">
+        <article class="feature"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><div><h3>Your setup, remembered.</h3><p>Save phone profiles with application, platform, build and log folders. Start from a familiar profile each time you test.</p></div></article>
+        <article class="feature"><svg class="icon" aria-hidden="true"><use href="#filter"/></svg><div><h3>The logs you actually need.</h3><p>Choose log types, filter by filename dates and times, and review matched files before collecting. Daily files remain visible when time filters apply.</p></div></article>
+        <article class="feature"><svg class="icon" aria-hidden="true"><use href="#file"/></svg><div><h3>Readable xlogs. Originals included.</h3><p>Supported IMO xlogs convert locally when the team decoding key is installed. Keep the original and readable copy together in your collection.</p></div></article>
+      </div>
+    </section>
+
+    <section id="workflow" class="workflow-section" aria-labelledby="workflow-title"><div class="wrap">
+      <div class="workflow-heading"><div class="section-heading"><div class="eyebrow">From phone to handoff</div><h2 id="workflow-title">Three steps.<br>One shareable ZIP.</h2></div><p>A repeatable routine for the next issue, the next phone, and the next test run.</p></div>
+      <ol class="steps"><li class="step"><span class="step-number">01 /</span><h3>Choose &amp; connect</h3><p>Select your phone profile. Connect Android over USB, or use iOS USB app access or PC sandbox.</p></li><li class="step"><span class="step-number">02 /</span><h3>Find the right files</h3><p>Choose the log types and date range. Scan and review the matching files before you collect.</p></li><li class="step"><span class="step-number">03 /</span><h3>Collect &amp; share</h3><p>Save the logs and export a ZIP. Attach it to your issue or send it to the developer investigating it.</p></li></ol>
+    </div></section>
+
+    <section id="getting-started" class="getting-started section wrap" aria-labelledby="setup-title">
+      <div class="section-heading"><div class="eyebrow">A quick first connection</div><h2 id="setup-title">Your phone.<br>Your preferred way in.</h2><p>Use the connection method that fits your device and app build. The same log-selection and collection flow follows.</p></div>
+      <div class="setup">
+        <div class="setup-tabs" role="tablist" aria-label="Phone connection setup" hidden><button class="setup-tab" type="button" role="tab" id="tab-android" aria-controls="panel-android" aria-selected="true">Android USB</button><button class="setup-tab" type="button" role="tab" id="tab-ios" aria-controls="panel-ios" aria-selected="false" tabindex="-1">iOS USB</button><button class="setup-tab" type="button" role="tab" id="tab-sandbox" aria-controls="panel-sandbox" aria-selected="false" tabindex="-1">PC sandbox</button></div>
+        <div class="setup-panel" id="panel-android" role="tabpanel" aria-labelledby="tab-android" tabindex="0"><h3>Connect an Android test phone.</h3><ol><li>Install Android Platform-Tools and enable <strong>USB debugging</strong> on the phone.</li><li>Connect by USB and <strong>allow this computer</strong> when the phone asks.</li><li>Choose your Android profile in LogYah, refresh devices, and select <strong>Check</strong>.</li></ol><p class="setup-note">ADB must be available on your computer. <a href="https://developer.android.com/tools/releases/platform-tools" target="_blank" rel="noopener noreferrer">Get Android Platform-Tools ↗</a></p></div>
+        <div class="setup-panel" id="panel-ios" role="tabpanel" aria-labelledby="tab-ios" tabindex="0"><h3>Read files from a supported iOS app.</h3><ol><li>Connect your iPhone by USB, unlock it, and choose <strong>Trust This Computer</strong>.</li><li>Select your iOS profile and choose <strong>Direct app files (USB)</strong> in Connect.</li><li>Select the phone, refresh apps, choose a matching build if needed, and select <strong>Check</strong>.</li></ol><p class="setup-note">The app must allow full-container access. If it does not, use PC sandbox. Windows also needs Apple device drivers and Mobile Device Support.</p></div>
+        <div class="setup-panel" id="panel-sandbox" role="tabpanel" aria-labelledby="tab-sandbox" tabindex="0"><h3>Use the iOS app’s PC sandbox.</h3><ol><li>Enable <strong>PC sandbox</strong> inside your phone app.</li><li>Choose your iOS profile and <strong>PC sandbox</strong> in LogYah’s Connect section.</li><li>Enter the address shown on the phone and select <strong>Check</strong>.</li></ol><p class="setup-note">Your computer must be able to reach the phone’s sandbox address. Allow Local Network access if macOS asks.</p></div>
+      </div>
+    </section>
+
+    <section id="download" class="downloads-section wrap" aria-labelledby="download-title">
+      <div class="download-heading"><div><div class="eyebrow">Made for your next test run</div><h2 id="download-title">Less chasing logs.<br>More moving things forward.</h2><p>Choose your computer to get started. Installer downloads will be available here after team access is set up.</p></div><span class="team-label"><svg class="icon" aria-hidden="true"><use href="#lock"/></svg>Team distribution</span></div>
+      <div class="download-cards">
+        <article class="download-card"><div class="download-platform"><svg class="icon" aria-hidden="true"><use href="#windows"/></svg><div><h3>LogYah for Windows</h3><p>Windows 10 / 11 · x64</p></div></div><span id="download-windows" class="download-button" role="link" aria-disabled="true" aria-label="Windows installer coming soon">Coming soon</span></article>
+        <article class="download-card"><div class="download-platform"><svg class="icon" aria-hidden="true"><use href="#apple"/></svg><div><h3>LogYah for macOS</h3><p>Mac · Apple Silicon</p></div></div><span id="download-macos" class="download-button" role="link" aria-disabled="true" aria-label="macOS installer coming soon">Coming soon</span></article>
+      </div>
+      <p class="download-note"><svg class="icon" aria-hidden="true"><use href="#down"/></svg>Already have LogYah? Open Updates in the app and choose “Check for updates”.</p>
+    </section>
+
+    <section id="faq" class="faq-section section wrap" aria-labelledby="faq-title">
+      <div class="section-heading"><div class="eyebrow">A few useful answers</div><h2 id="faq-title">Before you<br>plug in.</h2></div>
+      <div class="faqs">
+        <details><summary>Does LogYah upload my phone logs?</summary><p>Collection and xlog decoding run on your computer. You choose how to share the exported ZIP. If you submit feedback, the details and optional screenshot you attach are sent to the team’s feedback service.</p></details>
+        <details><summary>Will iOS USB work with every installed app?</summary><p>Access depends on the installed app’s permissions. Direct app files requires full-container access; Documents-only access cannot read Library/Caches. Use the app’s PC sandbox if USB access is unavailable.</p></details>
+        <details><summary>Do I need a key for xlog conversion?</summary><p>Supported encrypted IMO xlogs need the matching team decoding key installed on your computer. If conversion is unavailable or fails, collected originals stay available and LogYah shows a warning. You can still export those originals in a ZIP.</p></details>
+        <details><summary>Can I reuse the same phone setup?</summary><p>Yes. Phone profiles remember application, platform, app build and log folders. Choose the matching profile for your next test and check the connection again before scanning.</p></details>
+        <details><summary>How do I get the latest app version?</summary><p>Open Updates in LogYah and choose Check for updates. When a compatible package is available, review its notes, download it, and choose Install update &amp; restart.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap"><a href="#top" class="brand footer-brand" aria-label="LogYah home"><svg class="brand-mark" aria-hidden="true"><use href="#logo"/></svg><span class="brand-name">Log<span>Yah</span></span></a><p>A little less busywork. A better testing day.</p><a href="#top">Back to top<svg class="icon" style="transform:rotate(-90deg)" aria-hidden="true"><use href="#arrow"/></svg></a></footer>
+
+  <script>
+    // Only set these to server-protected installer endpoints after access control
+    // is deployed. Never place shared update keys or key-bearing URLs in this page.
+    const TEAM_DOWNLOADS = { windows: "", macos: "" };
+    for (const [platform, path] of Object.entries(TEAM_DOWNLOADS)) {
+      // Same-origin, fixed endpoints keep private query keys out of public HTML.
+      // A static URL or a hidden link is not an access-control mechanism.
+      if (!["windows", "macos"].includes(platform) || path !== "/downloads/" + platform) continue;
+      const pending = document.getElementById("download-" + platform);
+      const link = document.createElement("a");
+      link.id = pending.id; link.className = "download-button ready";
+      link.href = path; link.textContent = "Team download";
+      link.setAttribute("aria-label", "Get the " + (platform === "macos" ? "macOS" : "Windows") + " installer with team access");
+      pending.replaceWith(link);
+    }
+
+    const tabs = [...document.querySelectorAll('[role="tab"]')];
+    function selectTab(tab, focus = false) {
+      for (const item of tabs) {
+        const selected = item === tab;
+        item.setAttribute("aria-selected", String(selected)); item.tabIndex = selected ? 0 : -1;
+        document.getElementById(item.getAttribute("aria-controls")).hidden = !selected;
+      }
+      if (focus) tab.focus();
+    }
+    selectTab(tabs[0]);
+    document.querySelector(".setup-tabs").hidden = false;
+    tabs.forEach((tab, index) => {
+      tab.addEventListener("click", () => selectTab(tab));
+      tab.addEventListener("keydown", event => {
+        let next;
+        if (event.key === "ArrowRight") next = (index + 1) % tabs.length;
+        else if (event.key === "ArrowLeft") next = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === "Home") next = 0;
+        else if (event.key === "End") next = tabs.length - 1;
+        else return;
+        event.preventDefault(); selectTab(tabs[next], true);
+      });
+    });
+  </script>
+</body>
+</html>
