@@ -53,6 +53,12 @@
     .downloads-section{background:#132521;border:1px solid #304b42;border-radius:13px;padding:48px 52px;position:relative;overflow:hidden}.download-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:30px}.download-heading h2{font-size:35px;line-height:1.25;font-weight:560;letter-spacing:-1.4px;margin:12px 0}.download-heading p{font-size:13px;color:#adc4ba;margin:0;max-width:470px;line-height:1.85}.team-label{display:inline-flex;align-items:center;gap:7px;color:#c3d7cf;border:1px solid #3e5c50;white-space:nowrap;padding:7px 10px;border-radius:5px;font:10px var(--mono)}.team-label svg{width:13px;height:13px}.download-cards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}.download-card{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#0f1e1b;border:1px solid #354f44;padding:23px;border-radius:8px}.download-platform{display:flex;gap:15px;align-items:center}.download-platform>.icon{width:25px;height:25px;color:var(--text)}.download-platform h3{font-size:15px;line-height:1.5;margin:0;font-weight:550}.download-platform p{font-size:11px;color:#a8c0b4;margin:2px 0 0}.download-button{border:1px solid #405c50;border-radius:5px;padding:9px 12px;color:#b3cbbc;background:#20382c;font-size:10px;font-weight:550;white-space:nowrap;cursor:default;display:inline-flex;align-items:center;justify-content:center;min-height:38px}.download-button.ready{background:var(--mint);color:#0b2927;cursor:pointer}.download-button.ready:hover{background:#a0eee4}.download-note{font-size:11px;color:#adc4ba;margin:21px 0 0;display:flex;gap:9px;align-items:flex-start}.download-note svg{width:15px;height:15px;margin-top:1px}
     .faq-section{display:grid;grid-template-columns:.75fr 1.25fr;gap:100px}.faqs{border-top:1px solid var(--border)}details{border-bottom:1px solid var(--border)}summary{display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:14px;font-weight:500;cursor:pointer;list-style:none;padding:22px 0}summary::-webkit-details-marker{display:none}summary::after{content:"+";font:20px/1 var(--sans);color:var(--mint)}details[open] summary::after{content:"−"}details p{font-size:13px;color:var(--muted);line-height:1.9;max-width:580px;margin:0 30px 23px 0}
     .site-footer{display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:1px solid var(--border);padding:29px 0 35px}.footer-brand{font-size:19px;gap:8px}.footer-brand .brand-mark{width:31px;height:31px}.site-footer p{font-size:11px;color:var(--muted);margin:0}.site-footer>a:last-child{display:flex;gap:8px;align-items:center;font-size:11px;color:var(--muted)}.site-footer>a:last-child .icon{width:15px;height:15px}
+    #workspace-demo{padding-bottom:0}.preview-stage{position:relative;padding-bottom:52px}.preview-stage .zip-receipt{right:0;bottom:5px;max-width:calc(100% - 16px)}
+    button.preview-profile{display:block;width:100%;text-align:left;background:transparent;font-family:var(--sans);cursor:pointer;transition:background .15s,border-color .15s}.preview-profile.active{background:#13332f;border-color:#4d8a7f}.preview-profile:not(:disabled):hover{background:#20352f;border-color:#507c70}.preview-profile:disabled{cursor:default}
+    .demo-sources{border:0;padding:0;margin:0;min-width:0}.demo-sources legend{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.demo-sources .log-line{cursor:pointer;border-radius:3px}.demo-sources .log-line:hover{background:#172d2c}.demo-sources .log-line:focus-within{outline:2px solid var(--mint);outline-offset:2px}.demo-sources input{width:12px;height:12px;flex-shrink:0;margin:0;accent-color:var(--mint);cursor:pointer}
+    .preview-collect{flex-wrap:wrap;row-gap:10px}.preview-collect button{min-width:85px;min-height:32px;padding:7px 12px;border:1px solid transparent;border-radius:4px;background:var(--mint);color:#0b2927;font:650 9px/1.4 var(--sans);cursor:pointer}.preview-collect button:not(:disabled):hover{background:#a0eee4}.preview-collect button:disabled{opacity:.48;cursor:default}
+    #workspace-demo figcaption{position:static;top:auto;margin-top:12px;font-size:10px;line-height:1.7}.demo-reset{margin-left:10px;padding:4px 8px;min-width:40px;min-height:28px;border:1px solid var(--border);border-radius:4px;background:transparent;color:var(--mint);font:10px var(--mono);vertical-align:middle;cursor:pointer}.demo-reset:hover{background:#19332f}.demo-reset:disabled{cursor:default;opacity:.5}.demo-disclaimer{display:block;margin-top:4px;font-size:9px}.demo-noscript{display:block;color:var(--gold);margin-top:7px}
+    .zip-receipt[data-state=ready]{border-color:var(--mint)}.zip-receipt[data-state=packing] .receipt-icon{animation:demo-pulse .6s ease-in-out infinite alternate}.zip-receipt[data-state=empty]{border-color:#79633e}@keyframes demo-pulse{to{opacity:.45}}
     @media(min-width:1500px){.hero{gap:75px}}
     @media(max-width:1100px){.wrap{width:calc(100% - 64px)}.hero{gap:35px;padding:58px 0 75px;grid-template-columns:.95fr 1.1fr}h1{font-size:53px;letter-spacing:-2.8px}.hero-copy>p{font-size:15px}.preview-body{grid-template-columns:117px minmax(0,1fr)}.preview-main{padding:20px 15px}.preview-sidebar{padding-inline:8px}.preview-profile{padding-inline:6px}.hero-platforms{gap:13px}.zip-receipt{right:-8px;padding:11px}.features,.getting-started{gap:55px}.support-items{gap:20px}.downloads-section{padding:38px}.download-card{padding:19px;gap:12px}.download-platform{gap:10px}.faq-section{gap:65px}}
     @media(max-width:850px){.hero{grid-template-columns:1fr;gap:49px;max-width:650px;margin:auto;padding-top:46px}.hero-copy{max-width:570px}h1{font-size:64px}.hero-copy>p{max-width:445px;font-size:16px}.preview{margin-inline:8px}.preview-body{grid-template-columns:160px minmax(0,1fr)}.preview-main{padding:24px}.preview-profile{font-size:10px;padding:12px}.preview-profile strong{font-size:10px}.preview-profile span{font-size:9px}.preview-label{font-size:9px}.preview-collect>b{font-size:10px}.zip-receipt{right:-13px;bottom:44px;padding:13px 20px}.support-strip{align-items:flex-start}.support-items{display:grid;grid-template-columns:1fr 1fr;gap:16px 25px}.support-strip>span{max-width:150px}.features,.getting-started{grid-template-columns:1fr;gap:38px}.section{padding-block:72px}.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:25px}.feature{padding:0;border:0;gap:13px}.feature:last-child{grid-column:1/-1;border-top:1px solid var(--border);padding-top:24px}.workflow-heading p{max-width:235px}.steps{gap:26px}.download-cards{grid-template-columns:1fr}.download-heading h2{font-size:32px}.faq-section{grid-template-columns:1fr;gap:30px}.site-footer p{max-width:190px}.nav{gap:24px}.getting-started .section-heading>p{max-width:550px}.setup-panel{min-height:0}}
@@ -105,16 +111,23 @@
         <div class="hero-actions"><a class="button button-primary" href="#download">Get LogYah<svg class="icon" aria-hidden="true"><use href="#down"/></svg></a><a class="text-link" href="#workflow">See how it works<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
         <div class="hero-platforms"><span><svg class="icon" aria-hidden="true"><use href="#check"/></svg>iOS + Android logs</span><span><svg class="icon" aria-hidden="true"><use href="#check"/></svg>Windows + macOS app</span></div>
       </div>
-      <figure class="preview" aria-label="Illustrative LogYah workspace with saved phone profiles, selected log types, and a ZIP export">
-        <div class="app-window" aria-hidden="true">
-          <div class="window-bar"><i></i><i></i><i></i><span>LogYah · Log workspace</span></div>
-          <div class="preview-body">
-            <div class="preview-sidebar"><div class="preview-brand">Log<span>Yah</span></div><div class="preview-label">Phone profiles</div><div class="preview-profile"><strong>BIGO LIVE · iOS</strong><span>Test iPhone</span></div><div class="preview-profile active"><strong>IMO · Android</strong><span>Test Android</span></div></div>
-            <div class="preview-main"><div class="preview-heading">Collect logs<svg class="icon"><use href="#folder"/></svg></div><div class="preview-context">IMO · Android</div><div class="connection"><i></i>Android connected via USB</div><div class="preview-section-heading">Choose log types<span>Today</span></div><div class="log-line"><span class="tick">✓</span>Client xlog<em>4 files</em></div><div class="log-line"><span class="tick">✓</span>Video SDK<em>2 files</em></div><div class="log-line"><span class="tick">✓</span>Audio SDK<em>2 files</em></div><div class="preview-collect"><span>8 matched files</span><b>Collect logs ↗</b></div></div>
+      <figure class="preview" id="workspace-demo" aria-label="Interactive LogYah demo using sample data" aria-describedby="demo-caption">
+        <div class="preview-stage">
+          <div class="app-window" role="group" aria-label="Sample log collection controls">
+            <div class="window-bar"><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><span>LogYah · Interactive demo</span></div>
+            <div class="preview-body">
+              <div class="preview-sidebar"><div class="preview-brand">Log<span>Yah</span></div><div class="preview-label">Phone profiles</div><button type="button" class="preview-profile" data-demo-profile="bigo" aria-label="BIGO LIVE iOS sample profile" aria-pressed="false" disabled><strong>BIGO LIVE · iOS</strong><span>Test iPhone</span></button><button type="button" class="preview-profile active" data-demo-profile="imo" aria-label="IMO Android sample profile" aria-pressed="true" disabled><strong>IMO · Android</strong><span>Test Android</span></button></div>
+              <div class="preview-main">
+                <div class="preview-heading">Collect logs<svg class="icon" aria-hidden="true"><use href="#folder"/></svg></div><div class="preview-context" id="demo-profile-context">IMO · Android</div><div class="connection"><i aria-hidden="true"></i><span id="demo-connection">Demo: Android USB</span></div>
+                <div class="preview-section-heading">Choose log types<span>Today</span></div>
+                <fieldset class="demo-sources"><legend>Sample log types</legend><label class="log-line"><input id="demo-client" type="checkbox" data-demo-source="client" checked disabled><span id="demo-client-label">Client xlog</span><em id="demo-client-count">4 files</em></label><label class="log-line"><input id="demo-video" type="checkbox" data-demo-source="video" checked disabled><span id="demo-video-label">Video SDK</span><em id="demo-video-count">2 files</em></label><label class="log-line"><input id="demo-audio" type="checkbox" data-demo-source="audio" checked disabled><span id="demo-audio-label">Audio SDK</span><em id="demo-audio-count">2 files</em></label></fieldset>
+                <div class="preview-collect"><span id="demo-total">8 matched files</span><button id="demo-collect" type="button" disabled>Collect logs ↗</button></div>
+              </div>
+            </div>
           </div>
+          <div class="zip-receipt" id="demo-result" role="status" aria-live="polite" aria-atomic="true" data-state="idle"><div class="receipt-icon"><svg class="icon" aria-hidden="true"><use href="#zip"/></svg></div><div><strong id="demo-result-title">Try a sample collection.</strong><span id="demo-result-detail">8 sample files selected</span></div></div>
         </div>
-        <div class="zip-receipt" aria-hidden="true"><div class="receipt-icon"><svg class="icon"><use href="#zip"/></svg></div><div><strong>Ready for your developer.</strong><span>Selected logs → one ZIP</span></div></div>
-        <figcaption>Illustrative workspace · sample profiles and files</figcaption>
+        <figcaption id="demo-caption">Try it: switch profiles or toggle logs.<button class="demo-reset" id="demo-reset" type="button" aria-label="Reset interactive demo" disabled>Reset</button><span class="demo-disclaimer">Sample data only · no phone or files are accessed.</span><noscript><span class="demo-noscript">Enable JavaScript to try the interactive demo.</span></noscript></figcaption>
       </figure>
     </section>
 
@@ -182,6 +195,82 @@
       link.setAttribute("aria-label", "Get the " + (platform === "macos" ? "macOS" : "Windows") + " installer with team access");
       pending.replaceWith(link);
     }
+
+    (() => {
+      const root = document.getElementById("workspace-demo");
+      const profiles = {
+        imo: { name: "IMO · Android", connection: "Demo: Android USB", sources: { client: ["Client xlog", 4], video: ["Video SDK", 2], audio: ["Audio SDK", 2] } },
+        bigo: { name: "BIGO LIVE · iOS", connection: "Demo: iOS USB app files", sources: { client: ["Client log", 3], video: ["Video SDK", 2], audio: ["Audio SDK", 1] } }
+      };
+      const profileButtons = [...root.querySelectorAll("[data-demo-profile]")];
+      const inputs = [...root.querySelectorAll("[data-demo-source]")];
+      const collect = document.getElementById("demo-collect");
+      const reset = document.getElementById("demo-reset");
+      const result = document.getElementById("demo-result");
+      let profile = "imo", phase = "idle", attempt = 0, timer = null;
+
+      function selectedCount() {
+        return inputs.reduce((count, input) => count + (input.checked ? profiles[profile].sources[input.dataset.demoSource][1] : 0), 0);
+      }
+      function cancelCollection() {
+        attempt += 1;
+        if (timer !== null) window.clearTimeout(timer);
+        timer = null; phase = "idle";
+      }
+      function renderDemo() {
+        const data = profiles[profile], count = selectedCount();
+        for (const button of profileButtons) {
+          const selected = button.dataset.demoProfile === profile;
+          button.setAttribute("aria-pressed", String(selected));
+          button.classList.toggle("active", selected);
+        }
+        document.getElementById("demo-profile-context").textContent = data.name;
+        document.getElementById("demo-connection").textContent = data.connection;
+        for (const input of inputs) {
+          const name = input.dataset.demoSource, [label, files] = data.sources[name];
+          document.getElementById("demo-" + name + "-label").textContent = label;
+          document.getElementById("demo-" + name + "-count").textContent = files + (files === 1 ? " file" : " files");
+        }
+        document.getElementById("demo-total").textContent = count + (count === 1 ? " matched file" : " matched files");
+        collect.disabled = count === 0 || phase === "packing";
+        collect.textContent = phase === "packing" ? "Packing…" : phase === "ready" ? "Collect again ↗" : "Collect logs ↗";
+        result.dataset.state = count === 0 ? "empty" : phase;
+        document.getElementById("demo-result-title").textContent = count === 0 ? "Choose some logs." : phase === "packing" ? "Packing sample files…" : phase === "ready" ? "Demo ZIP ready" : "Try a sample collection.";
+        const files = count + (count === 1 ? " sample file" : " sample files");
+        document.getElementById("demo-result-detail").textContent = count === 0 ? "Select at least one log type." : phase === "ready" ? files + " · preview only" : phase === "packing" ? "Browser demo · " + files : files + " selected";
+      }
+      for (const button of profileButtons) {
+        button.disabled = false;
+        button.addEventListener("click", () => {
+          const next = button.dataset.demoProfile;
+          if (!Object.hasOwn(profiles, next) || next === profile) return;
+          cancelCollection(); profile = next;
+          inputs.forEach(input => { input.checked = true; });
+          renderDemo();
+        });
+      }
+      for (const input of inputs) {
+        input.disabled = false;
+        input.addEventListener("change", () => { cancelCollection(); renderDemo(); });
+      }
+      collect.addEventListener("click", () => {
+        if (phase === "packing" || selectedCount() === 0) return;
+        const currentAttempt = ++attempt;
+        phase = "packing"; renderDemo();
+        // Simulate feedback only: no files, device access, uploads or downloads.
+        timer = window.setTimeout(() => {
+          if (attempt !== currentAttempt) return;
+          timer = null; phase = "ready"; renderDemo();
+        }, 800);
+      });
+      reset.disabled = false;
+      reset.addEventListener("click", () => {
+        cancelCollection(); profile = "imo";
+        inputs.forEach(input => { input.checked = true; });
+        renderDemo();
+      });
+      renderDemo();
+    })();
 
     const tabs = [...document.querySelectorAll('[role="tab"]')];
     function selectTab(tab, focus = false) {
